@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommandGroup xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bb022600-d211-47ec-93a4-805b50d6db02">
+  <name>ТорговыеОперации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Торговые операции</value>
+  </synonym>
+  <representation>Auto</representation>
+</mdclass:CommandGroup>

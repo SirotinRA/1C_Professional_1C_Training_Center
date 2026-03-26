@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d1d6505c-454a-406e-94ac-e25238fc8c05">
+  <producedTypes>
+    <managerType typeId="901e7ec8-78f9-4717-a08a-e48506d35909" valueTypeId="fec586a1-1a69-4fe5-8bdf-bd7486df7994"/>
+    <valueManagerType typeId="3756d4c3-ecdb-4552-8bd9-186d4521919e" valueTypeId="4135d1c4-c231-40ab-803f-6475774e796c"/>
+    <valueKeyType typeId="97bfaba7-e68e-458a-a6a0-78e912785f00" valueTypeId="bef32d53-3cde-4b98-a606-3a95e735fd2e"/>
+  </producedTypes>
+  <name>НазваниеОрганизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Юридическое наименование организации</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>200</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="62f68430-b0f7-4103-96b6-3b15f69a63f3">
+  <producedTypes>
+    <selectionType typeId="23720dd5-a7be-46f7-8df6-2e37f1abcd8a" valueTypeId="51559afb-cd20-4ad7-9ffe-970ed54c7159"/>
+    <listType typeId="5a9b93bd-f440-4a0b-83cd-c1ef867c58c6" valueTypeId="6fec271e-74ba-4452-8776-65cbece581fa"/>
+    <managerType typeId="0953b224-ca93-4db1-8b81-6b15e026c1f4" valueTypeId="e33c1f96-522e-4499-95c0-3a3c99031968"/>
+    <recordSetType typeId="4db50505-08d7-461a-8a71-879e8586250f" valueTypeId="90c59fa5-f6c0-410c-a11a-58c723e0ac0d"/>
+    <recordKeyType typeId="bda0867e-5872-4a9b-9f7c-ff8c91a5bf45" valueTypeId="47f507e7-1b26-41ef-8c2e-7983d7c6cb31"/>
+    <recordType typeId="c4663d7c-278c-40c0-b7cf-da6422480eeb" valueTypeId="54fb7180-8308-4279-be3e-9113d50b9450"/>
+    <recordManagerType typeId="4b6e8471-0629-411e-bf84-e1d32ff4e5c8" valueTypeId="98ee29f3-ebae-4465-ae46-928067181657"/>
+  </producedTypes>
+  <name>ОкладыСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оклады сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="275edd87-9afd-4bc6-99ed-1f140fc0b235">
+    <name>Оклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оклад</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ДенежныеСредства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9297a782-1113-4b4c-8937-866487b3c048">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

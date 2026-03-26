@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cab03e25-9b8e-4be6-ad63-3e10f8116a3c">
+  <producedTypes>
+    <objectType typeId="df76b236-e595-4622-8f8d-867c1abcf0f6" valueTypeId="b86a9ff0-61ed-480d-b6b0-8d805aba8f0b"/>
+    <managerType typeId="8360fed8-b9a1-4657-af31-78881be0285b" valueTypeId="26a55263-431d-470c-929e-4a0a3b92b182"/>
+  </producedTypes>
+  <name>ОСВ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оборотно-сальдовая ведомость</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОСВ.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="37e06717-4a24-4dfb-9ad9-7ea1b2edcfee">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

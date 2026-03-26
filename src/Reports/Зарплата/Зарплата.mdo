@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="077c42e6-a288-42df-a629-148a1c19b522">
+  <producedTypes>
+    <objectType typeId="5ad8ec1f-67ce-42f1-a7bf-0f6f5b808c5e" valueTypeId="edc96721-3caa-4ada-a027-240fc8b8d9ca"/>
+    <managerType typeId="200716b5-7c6e-475c-8e30-a236c397212f" valueTypeId="2fc36d48-b3ed-461b-b6a7-d39d921950c2"/>
+  </producedTypes>
+  <name>Зарплата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зарплата</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.Зарплата.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="7c45ea7d-b5bf-4418-8bd0-1d50a86e4ad5">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

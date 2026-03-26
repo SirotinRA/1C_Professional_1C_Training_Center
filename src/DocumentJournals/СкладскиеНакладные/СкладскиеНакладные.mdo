@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ceba7c56-76d5-4bf8-8efb-e4f627639661">
+  <producedTypes>
+    <selectionType typeId="1dace402-5e43-4289-9212-0e84913f146e" valueTypeId="d03d742f-ad4e-4d65-8efb-c87c640d4aac"/>
+    <listType typeId="827d7c19-535e-4582-9cc8-b0715a027e02" valueTypeId="b4d27b7e-a7af-48d9-840a-349c439a3df6"/>
+    <managerType typeId="2b31f29c-4108-4af4-88ea-bd1b2777eee0" valueTypeId="c3725265-771a-4883-b663-e9401af57a8f"/>
+  </producedTypes>
+  <name>СкладскиеНакладные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Складские накладные</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registeredDocuments>Document.РасходнаяНакладная</registeredDocuments>
+  <registeredDocuments>Document.ПриходнаяНакладная</registeredDocuments>
+  <columns uuid="cfb204ae-c42a-4ed7-8dbc-b5e4858ed9ce">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <references>Document.РасходнаяНакладная.Attribute.Покупатель</references>
+    <references>Document.ПриходнаяНакладная.Attribute.Поставщик</references>
+  </columns>
+  <columns uuid="c01b945d-c3ff-498e-99fd-e8e00290e0dd">
+    <name>ИтоговаяСумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Итоговая сумма</value>
+    </synonym>
+    <references>Document.ПриходнаяНакладная.Attribute.ИтоговаяСумма</references>
+    <references>Document.РасходнаяНакладная.Attribute.ИтоговаяСумма</references>
+  </columns>
+  <forms uuid="9edcebe3-54e1-4d2f-b448-8a1137f98e99">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DocumentJournal>

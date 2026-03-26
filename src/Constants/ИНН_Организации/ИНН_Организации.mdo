@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0787bcb1-2c51-4eb6-ae05-3c5817ca1bbc">
+  <producedTypes>
+    <managerType typeId="2f8db017-6641-4baf-bc0f-9b2ea4496efe" valueTypeId="744e5fc7-a210-445a-8873-c525a9345bdb"/>
+    <valueManagerType typeId="501da17e-6839-4aa1-af1e-ef046d23dd30" valueTypeId="22db36ae-2875-4ee2-afb1-8eff5f5e42aa"/>
+    <valueKeyType typeId="a5b8e96b-5c0d-4abb-b884-b0abffd87d0e" valueTypeId="0b73b85e-71ae-4a94-bb61-b381b4572b82"/>
+  </producedTypes>
+  <name>ИНН_Организации</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИНН</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>12</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <format>
+    <key>ru</key>
+    <value>ЧГ=0</value>
+  </format>
+  <editFormat>
+    <key>ru</key>
+    <value>ЧГ=0</value>
+  </editFormat>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

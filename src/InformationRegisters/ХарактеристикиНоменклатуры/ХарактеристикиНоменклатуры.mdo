@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6de0989c-55fd-438a-8c7a-705a26ca8372">
+  <producedTypes>
+    <selectionType typeId="c59012b9-1408-4940-ba16-737a6ef095c3" valueTypeId="9f1d6d25-8e34-4937-90b4-4f9ad37e3b52"/>
+    <listType typeId="01df79d5-b116-4fb0-8466-8f8e620cae74" valueTypeId="9c342480-b4c5-4349-9eb7-e8dfe7b3fe6d"/>
+    <managerType typeId="69ef3701-1a6a-449f-9091-45ff81dd8b65" valueTypeId="e98f9e64-194a-43a6-9cfe-26a63b8d1df5"/>
+    <recordSetType typeId="8d2a7084-c0d5-414b-aafd-b01c5517af1b" valueTypeId="d00500d4-9daa-45be-9150-ad665986ca16"/>
+    <recordKeyType typeId="d7962f49-2303-49d4-8e02-22481c51685f" valueTypeId="dfa75a5e-b9d4-4cfc-bca1-be394385b8f1"/>
+    <recordType typeId="8bac23fb-97a8-4a4f-a5aa-aa6c578ef65a" valueTypeId="9c8ee398-5ab9-426a-99c2-daf4ae6a3266"/>
+    <recordManagerType typeId="49ec0983-e0c3-4210-b0a9-484f40101a7d" valueTypeId="6f4247b7-9095-456c-a0e9-11d9c0812be7"/>
+  </producedTypes>
+  <name>ХарактеристикиНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Характеристики номенклатуры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a9a861a4-e169-4c1a-91cd-b89f0d2e1092">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Characteristic.ВидыХарактеристик</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>InformationRegister.ХарактеристикиНоменклатуры.Dimension.Характеристика</field>
+    </choiceParameterLinks>
+    <linkByType>
+      <field>InformationRegister.ХарактеристикиНоменклатуры.Dimension.Характеристика</field>
+    </linkByType>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="6009c36c-949f-449e-abc9-aa8cb5b1eb14">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="80464fad-bfa5-4d0d-86fd-90f639aea9c6">
+    <name>Характеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристика</value>
+    </synonym>
+    <type>
+      <types>ChartOfCharacteristicTypesRef.ВидыХарактеристик</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

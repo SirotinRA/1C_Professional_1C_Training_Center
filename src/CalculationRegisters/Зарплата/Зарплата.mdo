@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3c479e69-d5f3-40d7-83ae-d2624bcc4e45">
+  <producedTypes>
+    <selectionType typeId="95d3c18c-0fdb-4116-aa4f-6f2372b84386" valueTypeId="751db32e-42d9-4039-bbce-eee3228a6b44"/>
+    <listType typeId="3d566f07-6f49-457f-aadf-f6c5e64eccf1" valueTypeId="7946070b-9252-4c65-9f91-f4811fd76b97"/>
+    <managerType typeId="75aa77de-b685-49be-839e-9fef131653ab" valueTypeId="65aa2545-0cb3-44c8-a2e9-d2ae308f05a7"/>
+    <recordSetType typeId="d4e2fce3-6243-467b-8f26-58878c084f91" valueTypeId="fc330080-598d-4251-89a6-2f5252c5929a"/>
+    <recordKeyType typeId="eb915957-37eb-49ea-9d5b-910ed79aefe5" valueTypeId="b528a211-9e0c-4245-a222-9fddcb55b105"/>
+    <recordType typeId="39868693-ea7b-4e1e-af2c-528f9c98bf30" valueTypeId="a34a1808-b57e-4e9f-a190-c7e6520b75bb"/>
+    <recalcsType typeId="646c79f5-2971-41f9-bd9b-24c427e3998d" valueTypeId="21f7c5d5-fb2c-40ff-80fb-c7e0c29e32c2"/>
+  </producedTypes>
+  <name>Зарплата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зарплата</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <actionPeriod>true</actionPeriod>
+  <schedule>InformationRegister.ПроизводственныйКалендарь</schedule>
+  <scheduleValue>InformationRegister.ПроизводственныйКалендарь.Resource.КоличествоЧасов</scheduleValue>
+  <scheduleDate>InformationRegister.ПроизводственныйКалендарь.Dimension.День</scheduleDate>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВидыРасчета</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="bfd40cee-1c5f-4f4d-bcef-7fe866f04837">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ДенежныеСредства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="b7906ad2-a3c7-4ad4-8c71-bc32f906ed67">
+    <name>Оклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оклад</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ДенежныеСредства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="f295b5ee-96fd-4072-90e1-1a9fd80c029b">
+    <name>НормаЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма часов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="34832bf1-19c5-462b-9953-b2f30268ca6e">
+    <name>ФактЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Факт часов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="9c6fad59-b0bc-4727-aea3-f4cf80e8a865">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

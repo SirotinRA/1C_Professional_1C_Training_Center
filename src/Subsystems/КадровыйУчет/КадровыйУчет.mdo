@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c68e5490-4089-43ef-b01e-e54a83f233f9">
+  <name>КадровыйУчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кадровый учет</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Подсистема_КадровыйУчет</picture>
+  </picture>
+  <content>Catalog.Сотрудники</content>
+  <content>InformationRegister.ОкладыСотрудников</content>
+  <content>Document.РасчетнаяВедомость</content>
+  <content>Document.РегистрацияПрогула</content>
+  <content>InformationRegister.ПроизводственныйКалендарь</content>
+  <content>DataProcessor.ЗаполнениеПроизводственногоКалендаря</content>
+  <content>ChartOfCalculationTypes.ВидыРасчета</content>
+  <content>CalculationRegister.Зарплата</content>
+  <content>Report.Зарплата</content>
+</mdclass:Subsystem>

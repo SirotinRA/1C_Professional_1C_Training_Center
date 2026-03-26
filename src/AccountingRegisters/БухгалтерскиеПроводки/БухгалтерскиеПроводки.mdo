@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccountingRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="db7a8704-8487-49bf-8a70-1b7d4317e183">
+  <producedTypes>
+    <selectionType typeId="fd735858-e737-4459-b7df-10fdb62e5434" valueTypeId="dd6c6c38-a033-4f93-a861-ca299e89ce96"/>
+    <listType typeId="d89a2a7d-13bc-4a98-be25-2646ca4892c2" valueTypeId="d8b023ab-9e1a-4edf-a7b4-16ed220d728e"/>
+    <managerType typeId="5b22b70f-2ad3-4530-9572-7734fe20dacf" valueTypeId="fdda9ce7-0263-4eb3-b01e-1afc45fa076a"/>
+    <recordSetType typeId="9ce12f5a-67fc-410d-b2e8-22beaf04e016" valueTypeId="ad5598dc-88e0-4577-ae92-51946a5ad7f8"/>
+    <recordKeyType typeId="a96b6cfc-ccee-492e-b702-6926a6351f08" valueTypeId="cdc821c1-e7de-4487-a12e-7d157d7a1ae0"/>
+    <recordType typeId="9b97d77a-5c0a-4a49-a095-696a6b5f5a89" valueTypeId="6f5f7411-caac-402a-92e4-93a4eb9967aa"/>
+    <extDimensionsType typeId="50e4b406-afaf-4c77-93e9-b0da3cc1b20d" valueTypeId="dc2161fd-aaab-4dac-b3bb-538f6a51e366"/>
+  </producedTypes>
+  <name>БухгалтерскиеПроводки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бухгалтерские проводки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <chartOfAccounts>ChartOfAccounts.ВидыСчетов</chartOfAccounts>
+  <correspondence>true</correspondence>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="02e9aa40-628f-4c68-b33f-9d7c57f9b804">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ДенежныеСредства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <balance>true</balance>
+  </resources>
+</mdclass:AccountingRegister>

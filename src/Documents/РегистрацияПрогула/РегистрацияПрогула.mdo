@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d4a0088-8a4a-407e-af27-859e5237f682">
+  <producedTypes>
+    <objectType typeId="6678ce7d-2cd2-40bd-983a-15e77dbd2cb8" valueTypeId="2947d9d2-736e-42d1-8608-dfc053fca66f"/>
+    <refType typeId="9f129b2d-cd3c-4f2f-9491-963bd0a46b4b" valueTypeId="9a16c522-6f63-49bc-a6d6-94cde02cf9bb"/>
+    <selectionType typeId="aa88bc32-5cd8-42bf-8997-928fe1375906" valueTypeId="65a19fbb-72f7-4953-876d-b43c7e9d46c7"/>
+    <listType typeId="9ed4e8c0-e898-48bb-ad6b-91030855d029" valueTypeId="b5dcebce-0bef-4699-b4dd-73e74754f6fd"/>
+    <managerType typeId="0e319b18-c3fc-43ab-ac69-6b3c37d2ce4b" valueTypeId="fdd8757b-a886-44f5-bc6b-b9d8859d6c24"/>
+  </producedTypes>
+  <name>РегистрацияПрогула</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация прогула</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РегистрацияПрогула.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>CalculationRegister.Зарплата</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="8a14aa71-5ff7-4951-b4f0-dc10ed535e38">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="01315e36-8476-4b10-ac2e-176c539fa3bb">
+  <producedTypes>
+    <refType typeId="92b22ea8-c9e7-468d-a0ec-08980b34d04d" valueTypeId="b577a13b-9e4c-41b6-82a7-6db5029cce75"/>
+    <listType typeId="45234d51-a6b0-4695-ac54-95aeaae9891c" valueTypeId="cfdd1484-3e9a-4524-8fae-ecfd466a0ac4"/>
+    <managerType typeId="e5a5ca24-e384-42a4-b45d-b9a59f2c7a20" valueTypeId="90ada2b7-a945-4218-b197-b20a8bc65e21"/>
+  </producedTypes>
+  <name>ПроисхожденияТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Происхождения товаров</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="500d7a3f-f75d-483f-81ad-c55502533261">
+    <name>Импортный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Импортный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c644dbf5-030b-4fa1-a513-da5c018d1bf5">
+    <name>Отечественный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отечественный</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

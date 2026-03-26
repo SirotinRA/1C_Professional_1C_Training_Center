@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba98b9cd-51de-43d7-9b15-a1534f928e4d">
+  <producedTypes>
+    <objectType typeId="28f888fa-62f6-4521-8a48-4476b0a348a8" valueTypeId="d874c62a-17ac-434b-8586-083ec79f97f1"/>
+    <refType typeId="f22dfb91-2796-4f57-bb66-31fd3aef6ddc" valueTypeId="1b752f72-ea2f-4df8-b8b4-ce99fb8d49d4"/>
+    <selectionType typeId="6407f25b-162b-4e85-ac85-296b99255068" valueTypeId="386a1d09-4629-4484-9e5e-31d6a876d8dc"/>
+    <listType typeId="2071c852-0bff-462c-88c5-735401230ad1" valueTypeId="74544c54-f688-41c0-ac84-b937e2303373"/>
+    <managerType typeId="478ee7b3-ae7f-49b6-a82e-9112f0d59275" valueTypeId="3f157ac6-b9c4-4d4c-8767-b7b5b2d09756"/>
+    <containerType typeId="93958b38-a68f-46a9-a535-c4f9557d01c8" valueTypeId="df02fda2-d087-49d6-9225-936b8336406b"/>
+  </producedTypes>
+  <name>ВидыХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды характеристик</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ВидыХарактеристик.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ВидыХарактеристик.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <characteristicExtValues>Catalog.ВариантыЗначенийХарактеристик</characteristicExtValues>
+  <type>
+    <types>Boolean</types>
+    <types>String</types>
+    <types>Date</types>
+    <types>Number</types>
+    <types>CatalogRef.ВариантыЗначенийХарактеристик</types>
+    <numberQualifiers>
+      <precision>32</precision>
+      <scale>5</scale>
+    </numberQualifiers>
+    <stringQualifiers>
+      <length>1024</length>
+    </stringQualifiers>
+    <dateQualifiers/>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

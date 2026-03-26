@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="051578be-1d50-460c-af4d-b9ba43728d9b">
+  <name>Профессионал</name>
+  <synonym>
+    <key>ru</key>
+    <value>1С:Профессионал</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="ff125206-6504-49a9-b1d5-10baea5753f2"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="9491acea-6b51-4dc5-8a80-ddb165b27fe6"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="ed7ba074-9b43-401b-b55f-40c5793b4daa"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="1ca8fc5f-4f63-4ce9-b99f-3de876050f96"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="08872b48-1a0b-4eb7-b3ba-bda9f5256906"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="60486a52-e988-453d-b895-c57cebc0f6b8"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="6b56779c-77be-42fa-a4af-dd57998b56fd"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <clientApplicationWindowsOpenVariant>OpenDataInDialogs</clientApplicationWindowsOpenVariant>
+  <defaultStyle>Style.МойСтиль</defaultStyle>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <logo/>
+  <splash/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.23</compatibilityMode>
+  <languages uuid="fb545555-c1a2-42b8-9fe2-891cbcaf1861">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.КадровыйУчет</subsystems>
+  <subsystems>Subsystem.НСИ</subsystems>
+  <subsystems>Subsystem.ТорговыйУчет</subsystems>
+  <subsystems>Subsystem.БухгалтерскийУчет</subsystems>
+  <styles>Style.МойСтиль</styles>
+  <commonPictures>CommonPicture.Подсистема_КадровыйУчет</commonPictures>
+  <commonPictures>CommonPicture.Подсистема_НСИ</commonPictures>
+  <commonPictures>CommonPicture.Подсистема_ТорговыйУчет</commonPictures>
+  <commonPictures>CommonPicture.Логотип</commonPictures>
+  <commonPictures>CommonPicture.Заставка</commonPictures>
+  <commonPictures>CommonPicture.Печать1</commonPictures>
+  <commonPictures>CommonPicture.Бух</commonPictures>
+  <roles>Role.Администрирование</roles>
+  <roles>Role.РаботаСДанными</roles>
+  <commonModules>CommonModule.РаботаСКонстантами</commonModules>
+  <commonModules>CommonModule.УКЗ_Клиент</commonModules>
+  <commonModules>CommonModule.УКЗ_ВызовСервера</commonModules>
+  <definedTypes>DefinedType.ДенежныеСредства</definedTypes>
+  <commandGroups>CommandGroup.ТорговыеОперации</commandGroups>
+  <commandGroups>CommandGroup.УчетныеДанные</commandGroups>
+  <commandGroups>CommandGroup.ПериодическиеДанные</commandGroups>
+  <commandGroups>CommandGroup.Характеристики</commandGroups>
+  <commandGroups>CommandGroup.ЗарплатныеОперации</commandGroups>
+  <commandGroups>CommandGroup.ФинансовыеОперации</commandGroups>
+  <constants>Constant.ГенеральныйДиректор</constants>
+  <constants>Constant.ИНН_Организации</constants>
+  <constants>Constant.НазваниеОрганизации</constants>
+  <constants>Constant.Телефон_Организации</constants>
+  <commonForms>CommonForm.ДанныеОрганизации</commonForms>
+  <commonForms>CommonForm.ТестоваяФорма</commonForms>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.Договоры</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ВариантыЗначенийХарактеристик</catalogs>
+  <documents>Document.ЗаказКлиента</documents>
+  <documents>Document.РасходнаяНакладная</documents>
+  <documents>Document.ПриходнаяНакладная</documents>
+  <documents>Document.РасчетнаяВедомость</documents>
+  <documents>Document.РегистрацияПрогула</documents>
+  <documentJournals>DocumentJournal.СкладскиеНакладные</documentJournals>
+  <enums>Enum.ВидыНоменклатуры</enums>
+  <enums>Enum.ПроисхожденияТоваров</enums>
+  <reports>Report.ОтчетПоПродажам</reports>
+  <reports>Report.ОстаткиТоваров</reports>
+  <reports>Report.Зарплата</reports>
+  <reports>Report.ОСВ</reports>
+  <dataProcessors>DataProcessor.ВыраженияИОператоры</dataProcessors>
+  <dataProcessors>DataProcessor.УниформальнаяКонсольЗапросов</dataProcessors>
+  <dataProcessors>DataProcessor.ЗаполнениеПроизводственногоКалендаря</dataProcessors>
+  <informationRegisters>InformationRegister.ЦеныНоменклатуры</informationRegisters>
+  <informationRegisters>InformationRegister.ХарактеристикиНоменклатуры</informationRegisters>
+  <informationRegisters>InformationRegister.Файлы</informationRegisters>
+  <informationRegisters>InformationRegister.ОкладыСотрудников</informationRegisters>
+  <informationRegisters>InformationRegister.ПроизводственныйКалендарь</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиТоваров</accumulationRegisters>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыХарактеристик</chartsOfCharacteristicTypes>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыСубконто</chartsOfCharacteristicTypes>
+  <chartsOfAccounts>ChartOfAccounts.ВидыСчетов</chartsOfAccounts>
+  <accountingRegisters>AccountingRegister.БухгалтерскиеПроводки</accountingRegisters>
+  <chartsOfCalculationTypes>ChartOfCalculationTypes.ВидыРасчета</chartsOfCalculationTypes>
+  <calculationRegisters>CalculationRegister.Зарплата</calculationRegisters>
+</mdclass:Configuration>

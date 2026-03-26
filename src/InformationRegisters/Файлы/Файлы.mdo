@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eac1055a-5e53-4e2a-aef6-07cbcb3a092a">
+  <producedTypes>
+    <selectionType typeId="6221810a-c114-45c0-be60-1639414e2046" valueTypeId="67dd596d-2b55-4fe6-af83-cf650af13f28"/>
+    <listType typeId="9d405c60-e185-4acb-b321-72c8c0cff5bc" valueTypeId="1a1170c6-44fb-4aab-989e-1b68acef399b"/>
+    <managerType typeId="e177f7c6-45b9-46de-b4f2-fbe0e3605b22" valueTypeId="48494eb5-199c-4b3c-b5fa-00a61e69fde6"/>
+    <recordSetType typeId="44393742-73e2-4f02-b829-b3aa703cd11a" valueTypeId="4a618dee-4b96-49c0-9c36-9fd26d848f87"/>
+    <recordKeyType typeId="35afde85-2615-45d4-9453-0b0f5e783f0f" valueTypeId="c6a08dee-d665-4bc5-bef5-a58986d2c833"/>
+    <recordType typeId="8e492003-a180-44f9-968f-dced40a93f82" valueTypeId="ea63ce74-43b5-4c4a-b2f8-6e24ddc9114f"/>
+    <recordManagerType typeId="12787c8a-2b6e-4111-a045-a6e0886bb7fc" valueTypeId="3172ce8b-d037-4f08-a117-48b3684190e6"/>
+  </producedTypes>
+  <name>Файлы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Файлы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="f31b6bea-c0eb-4593-a234-7f9e240adb1d">
+    <name>ДанныеФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные файла</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="ccdb8977-80ad-43de-a5aa-841845f4e396">
+    <name>Расширение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расширение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="070f55b3-338a-4e94-b12b-52e739784983">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Договоры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21086433-3dff-434f-931d-652a5d7bed8f">
+  <producedTypes>
+    <objectType typeId="50cd3cf8-6dc7-4249-9361-6424c533bd47" valueTypeId="792be36a-7fcd-4180-aef5-928860f40082"/>
+    <refType typeId="c7cb608f-affd-4a99-b1e0-4bc2d0743083" valueTypeId="537005c0-4b41-4109-bdc2-f2db074f9165"/>
+    <selectionType typeId="5ae3408f-c1c7-4832-b7f3-a402bae12fdd" valueTypeId="acd7e592-fbde-4e08-b8a9-1a14cf1b3db0"/>
+    <listType typeId="b238b1d5-ab52-4271-b675-8090c22b325b" valueTypeId="1beb47be-adf3-421c-9004-79bb97c38d7b"/>
+    <managerType typeId="b77698ed-b904-4ced-bcf0-a7b5915ac2bb" valueTypeId="a1802d41-8c3e-4f6f-bc59-dce411af3af5"/>
+  </producedTypes>
+  <name>Контрагенты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контрагенты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Контрагенты.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Контрагенты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Контрагент</value>
+  </objectPresentation>
+  <extendedObjectPresentation>
+    <key>ru</key>
+    <value>Контрагент компании</value>
+  </extendedObjectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Список контрагентов</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Список контрагентов компании</value>
+  </extendedListPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

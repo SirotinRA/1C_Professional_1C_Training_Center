@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1055235e-7aae-4fb0-8078-a9f9706ba7dd">
+  <producedTypes>
+    <objectType typeId="d943c8c0-3f1f-43d8-8ccd-e8ac37f8e195" valueTypeId="c6d820d3-e41c-4b10-92ce-78b559274f7d"/>
+    <refType typeId="da00a4df-3b80-4f8b-9213-39c1b5865147" valueTypeId="d94cee8f-9186-4c0e-87ba-8a8ad4deed8b"/>
+    <selectionType typeId="9cbf33ad-dc8e-495b-99ee-948b66895bac" valueTypeId="4cf2bb8a-8e8e-4c97-bc3e-e9aaf2380cb1"/>
+    <listType typeId="2d2e2534-1754-4c6e-9893-a09d977ba241" valueTypeId="e12331d5-bac0-405e-8330-9c2b38a13831"/>
+    <managerType typeId="c451fec5-8f3d-4cb7-b577-476d0fe5a806" valueTypeId="e9839885-89c1-4b71-b101-ee6efbe0f824"/>
+  </producedTypes>
+  <name>ВариантыЗначенийХарактеристик</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты значений характеристик</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВариантыЗначенийХарактеристик.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВариантыЗначенийХарактеристик.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <owners>ChartOfCharacteristicTypes.ВидыХарактеристик</owners>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

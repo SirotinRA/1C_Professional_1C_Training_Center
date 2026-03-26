@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d4b15458-110a-427a-8f3e-ba2fbbf86ba4">
+  <producedTypes>
+    <objectType typeId="8717ec5d-496a-4af9-9a89-4ac0bf6615f0" valueTypeId="9a6d5434-0c08-4fd7-a147-af9fc7e3debd"/>
+    <refType typeId="a5cc3d9a-74f7-4e40-a69e-38b033460605" valueTypeId="8f65f155-2e3b-405a-954e-125805a31d76"/>
+    <selectionType typeId="57dfe382-c62a-4217-b4bc-e9d12f8052fd" valueTypeId="c26999ca-b2bf-493c-aec4-bd5f905863df"/>
+    <listType typeId="40cc4c57-9210-4664-a7dc-b2953f7d67c1" valueTypeId="c3f51635-aca6-4330-9cbc-c193251e9d1a"/>
+    <managerType typeId="3cb45d21-9ae4-4a52-a0e4-6c47dd193f47" valueTypeId="3bb2c4fa-3d83-4861-945f-047c046abc07"/>
+    <containerType typeId="23239532-c2e7-42ff-a5ca-767925f183cc" valueTypeId="ce8a0628-1ac7-4571-9111-b57d3df7c2df"/>
+  </producedTypes>
+  <name>ВидыСубконто</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды субконто</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконто.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ВидыСубконто.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <type>
+    <types>CatalogRef.Сотрудники</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.Договоры</types>
+    <types>CatalogRef.Номенклатура</types>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="62c3f589-757c-4e3c-8f7d-78c75e788e46">
+      <name>Покупатель</name>
+      <description>Покупатель</description>
+      <code>000000001</code>
+      <type>
+        <types>CatalogRef.Контрагенты</types>
+      </type>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

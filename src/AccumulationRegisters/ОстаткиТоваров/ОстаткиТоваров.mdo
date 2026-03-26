@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="82671598-cec8-4eb0-b3a1-f8dea4c9566e">
+  <producedTypes>
+    <selectionType typeId="761df319-7423-47ee-8382-c5d37f57b7ee" valueTypeId="00868121-ff3e-4e66-a82a-c657210eb8c2"/>
+    <listType typeId="bee3ffd5-d2a9-4203-a0b8-51d7625b5234" valueTypeId="386be026-70d4-4934-aa8c-a374218e9cd8"/>
+    <managerType typeId="3c1c73ca-0dd0-4801-9c66-4cc342d46d4f" valueTypeId="b97ea983-2868-4c90-9c4b-5d7e8e6291f5"/>
+    <recordSetType typeId="08bdc99f-7440-4916-8282-f3d5d9b6976e" valueTypeId="c05d409c-1a7b-4d0e-bf39-741b00610657"/>
+    <recordKeyType typeId="c7c28de7-2707-4bb3-8f36-db2535f0a8f9" valueTypeId="4a3989ee-0d4e-4416-9d4a-d653740c4dd5"/>
+    <recordType typeId="e63ce5b3-bdab-42c1-b3f0-e13fc3d30631" valueTypeId="0bb7fe45-c977-4ec9-bb72-7c239dcd93b9"/>
+  </producedTypes>
+  <name>ОстаткиТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="989f1f5c-48d5-4006-8a74-a66d4c3a8950">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="65919b89-adfe-4212-9243-b12192298e55">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

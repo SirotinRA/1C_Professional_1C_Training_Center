@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="17082d8e-6e08-454f-a32a-24b62c61d76a">
+  <name>Подсистема_ТорговыйУчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема торговый учет</value>
+  </synonym>
+  <transparentPixel>
+    <x>88</x>
+    <y>21</y>
+  </transparentPixel>
+</mdclass:CommonPicture>

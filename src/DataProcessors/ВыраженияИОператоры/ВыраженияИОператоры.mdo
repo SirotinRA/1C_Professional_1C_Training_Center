@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="707744d8-dbaf-46d8-b239-fb42412fb990">
+  <producedTypes>
+    <objectType typeId="4aeaa308-9f5c-46f3-bea2-645149007ba5" valueTypeId="147c5f06-ba09-4634-bdf3-41c07dc0296e"/>
+    <managerType typeId="73ea0d8c-8579-4c60-94b0-7d71d0b5c0fe" valueTypeId="3011e137-bc68-4fda-9fd4-7c6164248b40"/>
+  </producedTypes>
+  <name>ВыраженияИОператоры</name>
+  <synonym>
+    <key>ru</key>
+    <value>&quot;Выражения и операторы&quot;</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ВыраженияИОператоры.Form.Форма</defaultForm>
+  <attributes uuid="513f974c-a6f3-4157-b774-450be9627286">
+    <name>Алгоритм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Алгоритм</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2aa868b8-c0ee-45ff-a871-4a01db1a2288">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="d4e8533b-81ec-4e33-992b-65e842ba9423">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ac38097a-ddac-4d25-a367-b915aaeffa78">
+    <name>ФормаСправки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма справки</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="f476c753-7d27-4181-ae2f-3bcc4e9e2cad">
+    <name>unzip</name>
+    <synonym>
+      <key>ru</key>
+      <value>Unzip</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="d9e7e5bb-ec14-4a1b-9ee9-b0e3ba43d803">
+    <name>V8Unpack</name>
+    <synonym>
+      <key>ru</key>
+      <value>V8Unpack.exe</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="c9a6cb52-1308-4b76-84d4-64f3f87d2718">
+    <name>zlib1</name>
+    <synonym>
+      <key>ru</key>
+      <value>zlib1.dll</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="b431baf9-9b1e-41c4-980a-1f6bdcac27ba">
+    <name>zip</name>
+    <synonym>
+      <key>ru</key>
+      <value>zip.exe</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+</mdclass:DataProcessor>

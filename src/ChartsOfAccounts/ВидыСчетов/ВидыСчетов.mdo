@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfAccounts xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="73955476-7ba3-4212-9470-56078f343951">
+  <producedTypes>
+    <objectType typeId="1ec2e7de-a02d-47e6-bca2-6b985468f1fe" valueTypeId="a4cf059a-4055-4e0c-b499-2774248f5bf8"/>
+    <refType typeId="e8b43cbb-a4c4-4c13-ba3f-a5cf1c186614" valueTypeId="9d2046d0-5734-4d84-8092-ea488d623eb5"/>
+    <selectionType typeId="c7c72b27-3dbd-4564-8167-2333bdfcaa75" valueTypeId="3e109df7-dcdb-41f1-b539-c58255409273"/>
+    <listType typeId="c603b8fc-432e-4eca-9d79-f532c73c8ea7" valueTypeId="67ad3ed7-577e-49e8-8c01-d6c57daf0176"/>
+    <managerType typeId="2eecc998-aec6-43d4-b5e9-05e0ee725e04" valueTypeId="0a8b5132-da23-4c95-a76a-8f29281cc3ae"/>
+    <extDimensionTypes typeId="82181cb1-9b90-41ad-b4ff-dd9406e453c0" valueTypeId="cff93c1b-d35a-423a-b3c0-d3fc9ef64396"/>
+    <extDimensionTypesRow typeId="17e2a4d8-f4a7-45a3-81ed-568e4ffb302f" valueTypeId="078d7623-97eb-4882-bac0-27fe707aaf2c"/>
+  </producedTypes>
+  <name>ВидыСчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды счетов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfAccounts.ВидыСчетов.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfAccounts.ВидыСчетов.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <extDimensionTypes>ChartOfCharacteristicTypes.ВидыСубконто</extDimensionTypes>
+  <maxExtDimensionCount>1</maxExtDimensionCount>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <predefined>
+    <items id="8fb7d761-4a24-401b-8d34-4a1ee2d45f05">
+      <name>Касса</name>
+      <description>Касса</description>
+      <code>50</code>
+      <accountType>ActivePassive</accountType>
+    </items>
+    <items id="69b6a6bd-aabe-48dd-a556-98240e9f2afb">
+      <name>Покупатели</name>
+      <description>Покупатели</description>
+      <code>62</code>
+      <accountType>ActivePassive</accountType>
+      <extDimensionTypes>
+        <characteristicType>ChartOfCharacteristicTypes.ВидыСубконто.Покупатель</characteristicType>
+      </extDimensionTypes>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfAccounts>

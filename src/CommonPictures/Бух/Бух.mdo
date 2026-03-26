@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="111fea3d-67db-445e-bdc9-0d8d9952cef0">
+  <name>Бух</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема_БухгалтерскийУчёт</value>
+  </synonym>
+  <transparentPixel>
+    <x>221</x>
+    <y>10</y>
+  </transparentPixel>
+</mdclass:CommonPicture>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e3e386d-722f-4830-9461-8af2d2b73262">
+  <name>ТорговыйУчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Торговый учет</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Подсистема_ТорговыйУчет</picture>
+  </picture>
+  <content>DefinedType.ДенежныеСредства</content>
+  <content>Catalog.Номенклатура</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Catalog.Договоры</content>
+  <content>Document.ЗаказКлиента</content>
+  <content>Document.РасходнаяНакладная</content>
+  <content>Document.ПриходнаяНакладная</content>
+  <content>Enum.ПроисхожденияТоваров</content>
+  <content>Enum.ВидыНоменклатуры</content>
+  <content>Report.ОтчетПоПродажам</content>
+  <content>AccumulationRegister.Продажи</content>
+  <content>InformationRegister.ЦеныНоменклатуры</content>
+  <content>DocumentJournal.СкладскиеНакладные</content>
+  <content>InformationRegister.ХарактеристикиНоменклатуры</content>
+  <content>ChartOfCharacteristicTypes.ВидыХарактеристик</content>
+  <content>Catalog.ВариантыЗначенийХарактеристик</content>
+  <content>AccumulationRegister.ОстаткиТоваров</content>
+  <content>Report.ОстаткиТоваров</content>
+</mdclass:Subsystem>

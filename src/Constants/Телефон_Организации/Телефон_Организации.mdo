@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9028a6ff-d0dc-43dd-92e1-630485f238e0">
+  <producedTypes>
+    <managerType typeId="4c5b79b3-d11f-4718-bb29-5cfc5491ab55" valueTypeId="b08d7564-45e1-461f-a961-9b5a2d22911d"/>
+    <valueManagerType typeId="a6fc3852-db09-45e1-970d-91f7547ba305" valueTypeId="cac658dc-306d-4a92-b7dc-0b9b86e47544"/>
+    <valueKeyType typeId="cce28512-a2d4-4f6f-a8a2-368b63181d6c" valueTypeId="58020411-4a76-49f2-85a9-20861c53384c"/>
+  </producedTypes>
+  <name>Телефон_Организации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Телефон</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>16</length>
+    </stringQualifiers>
+  </type>
+  <mask>+7(\999)999-99-99</mask>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

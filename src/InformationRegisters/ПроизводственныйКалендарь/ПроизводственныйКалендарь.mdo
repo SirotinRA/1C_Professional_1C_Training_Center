@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34676d46-9e74-41dc-af7e-b621d475e98b">
+  <producedTypes>
+    <selectionType typeId="48eb2a8f-2ce9-4958-a1ad-a09bb5dd02b3" valueTypeId="9907275b-7267-428b-90d9-95c83da4ae2b"/>
+    <listType typeId="a35694ad-864d-4b7f-ace9-9595243c23b4" valueTypeId="acdccb98-65af-481c-8800-c5865ca79a09"/>
+    <managerType typeId="f5d6fc8e-a7de-4d5b-b2c1-a0da3ae40e22" valueTypeId="85a228c4-1248-43b4-aba2-1229a45eb965"/>
+    <recordSetType typeId="f91b13d2-2f12-4682-a60b-b4f801c2c16d" valueTypeId="85e7a256-3a36-432c-8f28-7961d1cbf224"/>
+    <recordKeyType typeId="5548a99d-8dd9-4e45-a757-ae55e9403e96" valueTypeId="46c49aac-eae3-407b-9518-b61058e294a6"/>
+    <recordType typeId="bab88cb7-c40c-4ead-a3f3-6483b4ea230b" valueTypeId="2e366c6c-9dd0-4a1f-ba36-10bdb1ffc7d5"/>
+    <recordManagerType typeId="8287f6fe-8e8b-4668-8f96-53098750fa8f" valueTypeId="e8ce9e46-4ef4-4845-8782-113f75e4a0ae"/>
+  </producedTypes>
+  <name>ПроизводственныйКалендарь</name>
+  <synonym>
+    <key>ru</key>
+    <value>Производственный календарь</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ПроизводственныйКалендарь.Form.ФормаСписка</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="ae6d8083-d652-421a-8a17-7dfc364488c0">
+    <name>КоличествоЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество часов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>0</value>
+    </minValue>
+    <maxValue xsi:type="core:StringValue">
+      <value>12</value>
+    </maxValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="1924d620-1040-459c-a8c8-10e9ee1f6b27">
+    <name>День</name>
+    <synonym>
+      <key>ru</key>
+      <value>День</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="066f80bd-dae9-4250-965a-d724239a5eea">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>
